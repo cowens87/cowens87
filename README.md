@@ -1,50 +1,50 @@
 <!-- Generated from profile.yml by .design/make.py. Edit profile.yml, not this file. -->
 
 <p align="center">
-  <img src="assets/hero.svg?v=4c036d93" width="100%" alt="Cydnee Owens. Cloud Infrastructure · Platform Engineering · CI/CD · Telemetry · Networking · AI. Building systems. Automating complexity." />
+  <img src="assets/hero.svg?v=1c9d3c7e" width="100%" alt="Cydnee Owens. Cloud Infrastructure · Platform Engineering · CI/CD · Telemetry · Networking · AI. Building systems. Automating complexity." />
 </p>
 
 <p align="center">
-  <img src="assets/about.svg?v=146f1750" width="100%" alt="About: Software Engineer building the infrastructure, pipelines, and observability that keep code moving and systems healthy across AWS and Azure. I gravitate toward DevOps, automation, performance tuning, and untangling complex systems. Lately, I’ve been putting AI to work in CI/CD, telemetry, and engineering workflows because less toil means more time to build things that matter. I like clean code, reliable systems, clever automation, and apparently, 40,000 rows in a spreadsheet is my idea of a good time." />
+  <img src="assets/about.svg?v=b25d26da" width="100%" alt="About: Software Engineer building the infrastructure, pipelines, and observability that keep code moving and systems healthy across AWS and Azure. I gravitate toward DevOps, automation, performance tuning, and untangling complex systems. Lately, I’ve been putting AI to work in CI/CD, telemetry, and engineering workflows because less toil means more time to build things that matter. I like clean code, reliable systems, clever automation, and apparently, 40,000 rows in a spreadsheet is my idea of a good time." />
 </p>
 
 <p align="center">
-  <img src="assets/toolkit.svg?v=30bfe998" width="100%" alt="Toolkit: Cloud: AWS · Azure; Infra as code: Terraform · CloudFormation; Containers: Kubernetes · Docker · Helm; CI/CD: GitHub Actions · Argo CD; Observability: OTel · Coralogix · Prometheus · Grafana; Networking: VPC · VNet · DNS · private connectivity; Languages: Python · Ruby · Bash; Secrets: IAM · Doppler · AWS Secrets Manager" />
+  <img src="assets/toolkit.svg?v=a0d81787" width="100%" alt="Toolkit: Cloud: AWS · Azure; Infra as code: Terraform · CloudFormation; Containers: Kubernetes · Docker · Helm; CI/CD: GitHub Actions · Argo CD; Observability: OTel · Coralogix · Prometheus · Grafana; Networking: VPC · VNet · DNS · private connectivity; Languages: Python · Ruby · Bash; Secrets: IAM · Doppler · AWS Secrets Manager" />
 </p>
 
 <p align="center">
-  <img src="assets/ai.svg?v=5463f011" width="100%" alt="AI engineering: AI-assisted infrastructure: Terraform reviews, Kubernetes debugging, Auto-generated docs; Intelligent automation: Workflow automation, Incident investigation, Engineering reports; Agent development: MCP server integrations, Tool-calling workflows, Human-in-the-loop" />
+  <img src="assets/ai.svg?v=f88b92e1" width="100%" alt="AI engineering: AI-assisted infrastructure: Terraform reviews, Kubernetes debugging, Auto-generated docs; Intelligent automation: Workflow automation, Incident investigation, Engineering reports; Agent development: MCP server integrations, Tool-calling workflows, Human-in-the-loop" />
 </p>
 
 <p align="center">
-  <img src="assets/builds.svg?v=c27bab2a" width="100%" alt="Featured builds" />
+  <img src="assets/builds.svg?v=c5b97efe" width="100%" alt="Featured builds" />
 </p>
 
 <p align="center">
-  <img src="assets/build-1.svg?v=fb975797" width="32%" alt="KUBE.LAB: Kubernetes simulations &amp; learning (in progress)" />
-  <img src="assets/build-2.svg?v=5d64d95e" width="32%" alt="INFRA MAP: Visualize infrastructure at a glance (in progress)" />
-  <img src="assets/build-3.svg?v=9e0430d2" width="32%" alt="AWS LABS: Hands-on cloud architecture (in progress)" />
+  <img src="assets/build-1.svg?v=89925524" width="32%" alt="KUBE.LAB: Kubernetes simulations &amp; learning (in progress)" />
+  <img src="assets/build-2.svg?v=f2baa8bb" width="32%" alt="INFRA MAP: Visualize infrastructure at a glance (in progress)" />
+  <img src="assets/build-3.svg?v=758e1fff" width="32%" alt="AWS LABS: Hands-on cloud architecture (in progress)" />
 </p>
 
 <p align="center">
-  <img src="assets/build-4.svg?v=f730135e" width="32%" alt="AI DEVOPS AGENT: AI-assisted infrastructure ops (in progress)" />
-  <img src="assets/build-5.svg?v=59fcd1bb" width="32%" alt="AUTOMATION TOOLKIT: Reusable GitHub workflows (in progress)" />
-  <img src="assets/build-6.svg?v=1ba87962" width="32%" alt="MCP LAB: Connecting agents to real tools (in progress)" />
+  <img src="assets/build-4.svg?v=337ecbfc" width="32%" alt="AI DEVOPS AGENT: AI-assisted infrastructure ops (in progress)" />
+  <img src="assets/build-5.svg?v=c04623a2" width="32%" alt="AUTOMATION TOOLKIT: Reusable GitHub workflows (in progress)" />
+  <img src="assets/build-6.svg?v=f4e6f94f" width="32%" alt="MCP LAB: Connecting agents to real tools (in progress)" />
 </p>
 
 <p align="center">
-  <img src="assets/exploring.svg?v=6a10f205" width="100%" alt="Currently exploring: Advanced Kubernetes, AI agent architecture, MCP integrations, Cloud architecture" />
+  <img src="assets/exploring.svg?v=5c60f366" width="100%" alt="Currently exploring: Advanced Kubernetes, AI agent architecture, MCP integrations, Cloud architecture" />
 </p>
 
 <p align="center">
-  <img src="assets/connect.svg?v=470f2eda" width="100%" alt="Connect. Open to: platform, observability &amp; AI-tooling conversations" />
+  <img src="assets/connect.svg?v=3cb2d5fa" width="100%" alt="Connect. Open to: platform, observability &amp; AI-tooling conversations" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/cydnee-owens-683a3450/"><img src="assets/btn-linkedin.svg?v=4fdfed04" width="87" alt="LinkedIn" /></a>
-  <a href="mailto:cydnee.owens@gmail.com"><img src="assets/btn-email.svg?v=dabc5c20" width="69" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/cydnee-owens-683a3450/"><img src="assets/btn-linkedin.svg?v=26137769" width="87" alt="LinkedIn" /></a>
+  <a href="mailto:cydnee.owens@gmail.com"><img src="assets/btn-email.svg?v=64063a1e" width="69" alt="Email" /></a>
 </p>
 
 <p align="center">
-  <img src="assets/footer.svg?v=829396e5" width="100%" alt="cowens87@github:~$ keep building" />
+  <img src="assets/footer.svg?v=a97ddab6" width="100%" alt="cowens87@github:~$ keep building" />
 </p>
